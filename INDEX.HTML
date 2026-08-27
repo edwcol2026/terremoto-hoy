@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Terremotos Hoy</title>
+<style>
+body{margin:0;padding:0;background:#0a0a15;color:#e0e0e0;font-family:sans-serif;display:flex;justify-content:center;align-items:center;height:100vh;text-align:center}#app{background:#1c1c3a;padding:30px;border-radius:16px;max-width:600px;width:90%}h1{color:#ff6b6b;font-size:2rem}p{color:#b0b0d0;line-height:1.6}.tiny{font-size:0.7rem;color:#555;margin-top:20px}
+</style>
+</head>
+<body>
+<div id="app">
+  <h1>🌍 Terremotos Hoy</h1>
+  <p>⚠️ Esta página tiene protección contra inspección fácil.</p>
+  <p style="font-size:0.9rem;color:#888;">El código está minimizado y con bloqueo de atajos.</p>
+  <div class="tiny">🔒 Si necesitas más seguridad, la lógica crítica debe ir en backend (Netlify Functions).</div>
+</div>
+<script>
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('keydown',e=>{if(e.key==='F12'||(e.ctrlKey&&(e.key==='u'||e.key==='U'||e.key==='i'||e.key==='I')))e.preventDefault()});
+</script>
+</body>
+</html>
